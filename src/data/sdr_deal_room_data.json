@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "system_tag": "AW-V4000-SDR-DEAL-ROOM"
+  },
+  "milestones": [
+    {
+      "id": "SDR-01",
+      "date": "Dec 7 \u2013 Dec 18, 2026",
+      "title": "SV Academy SDR Fellowship Intensive (2 Weeks M\u2013F)",
+      "detail": "Master enterprise outbound tech-sales playbooks while polishing transfer essays & `ECON-006`."
+    },
+    {
+      "id": "SDR-02",
+      "date": "Late Dec 2026 \u2013 Jan 4, 2027",
+      "title": "Enterprise SDR Placement & Start Date ($2,500/mo+comm -> $70k\u2013$90k+comm)",
+      "detail": "Target Meta / Apple / NVIDIA sales development roles for maximum cash accumulation cleanly alongside Campus A.A. completion."
+    },
+    {
+      "id": "SDR-03",
+      "date": "Jan \u2013 Feb 2027",
+      "title": "Jack Kent Cooke Transfer & External Scholarships + Apple Columbia PhD Intro",
+      "detail": "Reconnect with Apple colleague (Columbia PhD Alumni) for GS advisor warm intro + submit JKC Undergraduate Transfer Scholarship."
+    },
+    {
+      "id": "SDR-04",
+      "date": "Mar 1 \u2013 Apr 1, 2027",
+      "title": "Submit Strictly Focused 5-School Transfer Applications",
+      "detail": "Princeton (Mar 1) \u2022 Yale EWSP (Mar 1) \u2022 Cornell Dyson/A&S (Mar 15) \u2022 NYU CAS (Apr 1) \u2022 Columbia GS (Mar 1/May 15)."
+    },
+    {
+      "id": "SDR-05",
+      "date": "Apr \u2013 May 2027",
+      "title": "Aid Letter Audit & Columbia GS 2-Semester Deferral Leverage",
+      "detail": "Use Yale EWSP / Princeton / Cornell 100%-need-met letters to appeal Columbia GS aid; defer 1\u20132 yrs if net cost needs SDR cash bridge."
+    }
+  ],
+  "aid_waterfall": [
+    {
+      "rank": 1,
+      "school": "Yale University (Eli Whitney Students Program \u2014 EWSP)",
+      "aid_guarantee": "Need-blind, 100% of demonstrated need met, 100% LOAN-FREE grants + Independent Student Financial Aid evaluation (no parental income wall)",
+      "why_best_full_ride": "Unlimited GSAS PhD Econ courses (ECON 5510/5550), Tobin Center for Economic Policy (top SIEPR/NY Fed feeder), Isaiah Andrews / Paul Goldsmith-Pinkham / Yusuke Narita, up to 18 transfer cr (2.5-yr shortest full-signal schedule).",
+      "deferral_compatibility": "Permits approved 1-2 yr deferral -> pairs cleanly with SV Academy SDR before matriculation."
+    },
+    {
+      "rank": 2,
+      "school": "Princeton University (Transfer Program)",
+      "aid_guarantee": "Need-blind domestic transfer, 100% of demonstrated need met, 100% LOAN-FREE grants ($0 tuition, room & board typically covered below ~$100k-$150k household income)",
+      "why_best_full_ride": "Unmatched Bendheim Center for Finance (Markus Brunnermeier, Nobuhiro Kiyotaki, Mikkel Plagborg-Moller) + JRCPPF + Pace Center; fixed 3.0-yr sophomore-transfer clock.",
+      "deferral_compatibility": "Confirm post-admission deferral with Dean of Admission for SV Academy SDR."
+    },
+    {
+      "rank": 3,
+      "school": "Cornell University (Dyson / Arts & Sciences)",
+      "aid_guarantee": "Need-blind domestic transfer, 100% of demonstrated need met (zero-loan packages for lower-income brackets)",
+      "why_best_full_ride": "Up to 60 transfer credits (2.5-yr schedule), 8 pre-approved ECON 6000 PhD courses toward B.A., Francesca Molinari / Jorg Stoye / Kaushik Basu + Einaudi Migrations Scholars; Campus AABA (Calc I + Stats + Micro/Macro) explicitly satisfies Dyson prerequisites.",
+      "deferral_compatibility": "Permits gap/deferral petitions for SV Academy SDR."
+    },
+    {
+      "rank": 4,
+      "school": "Columbia University (School of General Studies \u2014 IF AIDED / BRIDGED)",
+      "aid_guarantee": "Needs GS Institutional Aid + Pell + Outside Scholarships (Jack Kent Cooke Transfer / Soros / Point / employer) OR 2-semester SV Academy SDR savings bridge.",
+      "why_best_full_ride": "If net cost hits ~$0-$10k/yr (or covered cleanly by SV Academy cash), NYC + PhD Alumni Referral + Woodford/Ng/NY Fed returns Columbia to #1.",
+      "deferral_compatibility": "YES \u2014 Explicitly grants 1-2 semester deferral! Start SV Academy SDR this winter/spring -> defer Fall 2027 to Summer/Fall 2028 (or spring transfer) with cash cushion."
+    },
+    {
+      "rank": 5,
+      "school": "NYU CAS / Courant Economics-Mathematics (5th Active App \u2014 Aid-Dependent; Brown & MIT Excluded)",
+      "aid_guarantee": "NYU CAS transfer aid is limited/non-guaranteed (rare full rides); enroll only if external scholarships (JKC) + SV Academy SDR savings or targeted grant make net cost manageable. (Brown RUE excluded: although Mar 1 deadline >= Mar 1, RUE is need-aware for transfers & Brown A.B. is NOT higher odds than NYU Courant/Sargent for direct-to-Stanford Econ Ph.D. without a predoc; MIT excluded due to Calc II/III + 4 STEM lab pre-transfer wall.)",
+      "why_best_full_ride": "Academic PhD firepower only: direct access to Courant MATH-GA graduate analysis/probability + NYU GSAS ECON-GA courses + Sargent / Ludvigson / Caplin / Ray.",
+      "deferral_compatibility": "Confirm post-admission deferral with NYU CAS Transfer Admissions."
+    },
+    {
+      "rank": 6,
+      "school": "Excluded Full-Ride Audit Note (Brown RUE, MIT, Stanford, Amherst, UChicago)",
+      "aid_guarantee": "Strict 5-School Scope Locked (Yale EWSP, Princeton, Cornell, Columbia GS, NYU CAS): Brown RUE (Mar 1 separate portal; lower/equal direct-to-Stanford w/o predoc vs NYU) excluded per user decision rule; MIT excluded (requires Multivariable Calc + 2x Physics + Chem + Bio pre-transfer).",
+      "why_best_full_ride": "Concentrate 100% execution on the 5 active transfer applications (Yale EWSP #1 Full Ride, Princeton #2 Full Ride, Cornell #3 Full Ride, NYU #4 Courant/PhD Firepower, Columbia GS #5 If Funded/Bridged).",
+      "deferral_compatibility": "N/A \u2014 Strict 5-school target list."
+    }
+  ]
+}
